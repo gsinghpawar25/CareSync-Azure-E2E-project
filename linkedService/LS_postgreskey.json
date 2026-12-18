@@ -1,0 +1,10 @@
+{
+	"name": "LS_postgreskey",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://caresyncpostgreskey.vault.azure.net/"
+		}
+	}
+}
